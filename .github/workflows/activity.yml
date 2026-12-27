@@ -9,7 +9,7 @@ jobs:
   draw:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: node activity.mjs --check && node activity.mjs
         env:
           GITHUB_TOKEN: ${{ github.token }}
